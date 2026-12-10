@@ -1,4 +1,4 @@
-{% set version = "1.0.0" %}
+{% set version = "1.1.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
@@ -9,10 +9,10 @@ source:
   url:
     - {{ cran_mirror }}/src/contrib/connector_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/connector/connector_{{ version }}.tar.gz
-  sha256: b461494d561f33893e330a3302fbd55485a08e00936620d670d9fd9353ed6cf8
+  sha256: 68b17a9ef8225611301d83689f9ce63088b09c383ba77ceee0ce91fd1a4bf982
 
 build:
-  number: 1
+  number: 0
   noarch: generic
   rpaths:
     - lib/R/lib/
