@@ -1,18 +1,18 @@
-{% set version = "1.0.0" %}
+{% set version = "1.1.0" %}
 {% set posix = 'm2-' if win else '' %}
 
 package:
   name: r-connector
-  version: '{{ version|replace("-", "_") }}'
+  version: {{ version|replace("-", "_") }}
 
 source:
   url:
     - {{ cran_mirror }}/src/contrib/connector_{{ version }}.tar.gz
     - {{ cran_mirror }}/src/contrib/Archive/connector/connector_{{ version }}.tar.gz
-  sha256: b461494d561f33893e330a3302fbd55485a08e00936620d670d9fd9353ed6cf8
+  sha256: 68b17a9ef8225611301d83689f9ce63088b09c383ba77ceee0ce91fd1a4bf982
 
 build:
-  number: 2
+  number: 0
   noarch: generic
   rpaths:
     - lib/R/lib/
@@ -28,42 +28,42 @@ requirements:
     - cross-r-base {{ r_base }}    # [build_platform != target_platform]
   host:
     - r-base
-    - r-dbi
-    - r-r6 >=2.4.0
     - r-arrow
     - r-checkmate
     - r-cli
+    - r-dbi
     - r-dplyr
     - r-fs
     - r-glue
     - r-haven
     - r-jsonlite
-    - r-lifecycle
     - r-purrr
+    - r-r6 >=2.4.0
     - r-readr
     - r-readxl
     - r-rlang
+    - r-s7 >=0.2.0
     - r-vroom
     - r-writexl
     - r-yaml
     - r-zephyr >=0.1.1
   run:
     - r-base
-    - r-dbi
-    - r-r6 >=2.4.0
     - r-arrow
     - r-checkmate
     - r-cli
+    - r-dbi
     - r-dplyr
     - r-fs
     - r-glue
     - r-haven
     - r-jsonlite
-    - r-lifecycle
     - r-purrr
+    - r-r6 >=2.4.0
     - r-readr
     - r-readxl
     - r-rlang
+    - r-s7 >=0.2.0
     - r-vroom
     - r-writexl
     - r-yaml
